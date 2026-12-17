@@ -1,6 +1,7 @@
-function [Y,D,xy,leak,iciN]=matched_rx(c,gap_ns,absnu,echo,snr,extra_ns,extra_db)
+function [Y,D,xy,leak,iciN]=matched_rx(c,gap_ns,absnu,echo,snr,extra_ns,extra_db,drift_db)
 % Echo bearing chosen so that centre excess delay and differential Doppler
 % match prescribed targets. Each trial pairs raw FFT with its diagonal part.
+if nargin<8,drift_db=0;end
 if nargin<6,extra_ns=620;extra_db=-inf;end
 v=350/3.6;light=299792458; fc=c.fc; N=256;df=15000;
 t=c.t.';d=((0:N-1)'-(N-1)/2)/(N*df);B=[500 40]; L0=norm(B);
@@ -20,9 +21,10 @@ base=R(bins,:).*mean(rot0,1);
 R(bins,:)=X.*exp(fu*(e+gap(v*t)*1e9/light));
 rot1=exp(1i*ph(2)-2i*pi*fc*(gap(v*(t+d))-gap(0))/light+2i*pi*w*(t+d));
 leak=1-mean(abs(mean(rot1,1)).^2);
-amp=10^(echo/20);
-W=W+amp*ifft(R,[],1).*rot1;
-base=base+amp*R(bins,:).*mean(rot1,1);
+% dB slope across the seven-slot observation, fixed magnitude at the centre.
+amp=10.^((echo+drift_db*t/(max(t)-min(t)))/20);
+W=W+amp.*ifft(R,[],1).*rot1;
+base=base+amp.*R(bins,:).*mean(rot1,1);
 if isfinite(extra_db)
    R(bins,:)=X.*exp(fu*(e+extra_ns+200*1e9*t/fc));
    rot2=10^(extra_db/20)*exp(1i*ph(3)+2i*pi*(w-200)*(t+d));
