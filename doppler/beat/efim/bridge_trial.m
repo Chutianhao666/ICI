@@ -1,16 +1,19 @@
 function bridge_trial(layout,n)
-% Match both models to identical pilots. No transfer of estimates from PRACH.
+% China 5G-R n1 uplink: 1970 MHz centre, 10 MHz channel, 30 kHz SCS.
+% Compare fixed-zero and estimated differential-Doppler fits on identical pilots.
 if nargin<2,n=200;end
 slots=[0 2 4 6;0 1 4 6;0 1 2 3];s=slots(layout,:);
 c=bridge_model(s);h=general_model(c);hc=general_model(c,-20:5:20,c.tau,0);
-assert(abs(c.losHz-967.77)<.1);
+expected=(500/3.6)*1.970e9/299792458*c.bs(1)/c.los;
+assert(abs(c.losHz-expected)<1e-9);
+assert(abs(c.losHz-907.8581741)<.01);
 % name, excess ns, reflection dB, differential Hz, direct-path pilot SNR
 cases={'pair',280,-8.7,0,15;'pair',280,-8.7,-100,15;'pair',280,3,-100,15;
        'geo',280,-8.7,-100,15;'geo',280,-8.7,-1000,15;'geo',100,-8.7,-1000,15;
        'geo',100,-8.7,-1000,5;'station',280,-5.2,-100,15;'hilly',280,-8.7,-100,15;
        'tdld',NaN,NaN,NaN,15};
 f=fopen(sprintf('bridge_%d%d%d%d.csv',s),'w');assert(f>0);
-fprintf(f,'slots,case_id,kind,gap,echo_db,nu,snr,trial,x_m,y_m,tau_zero,tau_free,nu_free,it_zero,it_free,nmse_zero,nmse_free\n')
+fprintf(f,'slots,case_id,kind,gap,echo_db,nu,snr,trial,x_m,y_m,tau_zero,tau_free,nu_free,it_zero,it_free,nmse_zero,nmse_free\n');
 for k=1:size(cases,1)
  rng(331420+k,'twister');[kind,gap,db,nu,snr]=cases{k,:};n0=10^(-snr/10);
  for j=1:n
