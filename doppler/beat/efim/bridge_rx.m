@@ -25,10 +25,13 @@ if strcmp(kind,'geo')
  assert(abs(extra(0)*1e9/C-gap)<1e-5)
  assert(abs(-fc*(extra(1e-5)-extra(-1e-5))/(2e-5*C)-nu)<.001)
 end
-% Midpoint symbols, exact carrier phase over the useful symbol. The direct
-% geometric motion is removed. Other subcarriers are silent.
+% Midpoint symbols on the 512-point, 15.36 MHz NR n1 grid. The direct
+% geometric motion is removed. Only the 36 DM-RS tones in the 6-PRB
+% allocation are energized; data REs and the other PRBs are silent.
 dt=((0:N-1)'-(N-1)/2)/(N*c.df); tt=t+dt;
-bins=1+mod((-36:2:34)',N);fu=-2i*pi*(-36:2:34)'*c.df*1e-9;
+pilotBins=(-36:2:34)';
+bins=1+mod(pilotBins,N);fu=-2i*pi*pilotBins*c.df*1e-9;
+assert(numel(bins)==c.K && numel(unique(bins))==c.K);
 X=exp(1i*pi/4+1i*pi/2*randi([0 3],c.K,c.M));
 e=40*(rand-.5);rot=exp(2i*pi*rand(1,c.M)+2i*pi*(100*rand-50)*tt);
 W=zeros(N,c.M);Z=W;
