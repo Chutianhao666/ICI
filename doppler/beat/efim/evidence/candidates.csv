@@ -1,0 +1,578 @@
+arxiv,title
+2503.21823,Low-Rank Adaptation of Pre-Trained Stable Diffusion for Rigid-Body Target ISAR Imaging
+2504.12899,Tree-NeRV: A Tree-Structured Neural Representation for Efficient Non-Uniform Video Encoding
+2505.17567,Enhancing Fourier-based Doppler Resolution with Diffusion Models
+2505.24605,Model-Guided Network with Cluster-Based Operators for Spatio-Spectral Super-Resolution
+2506.05590,Nonlinear Causal Discovery through a Sequential Edge Orientation Approach
+2506.10630,Time Series Forecasting as Reasoning: A Slow-Thinking Approach with Reinforced LLMs
+2506.11497,Joint Angle and Velocity-Estimation for Target Localization in Bistatic mmWave MIMO Radar in the Presence of Clutter
+2506.13258,DoA Estimation using MUSIC with Range/Doppler Multiplexing for MIMO-OFDM Radar
+2506.16191,DCFNet: Doppler Correction Filter Network for Integrated Sensing and Communication in Multi-User MIMO-OFDM Systems
+2506.16236,Refining Ray-Tracing Accuracy and Efficiency in the Context of FRMCS Urban Railway Channel Predictions
+2506.17093,Identifiability of Deep Polynomial Neural Networks
+2506.18067,Cooperative Bistatic ISAC Systems for Low-Altitude Economy
+2506.22469,Multi-Modal Beamforming with Model Compression and Modality Generation for V2X Networks
+2506.22935,Differentiable Radar Ambiguity Functions: Mathematical Formulation and Computational Implementation
+2507.01286,Pursuing the limit of chirp parameter identifiability: A computational approach
+2507.01624,Frequency-switching Array Enhanced Physical-Layer Security in Terahertz Bands: A Movable Antenna Perspective
+2507.02613,"MULTI-SCOUT: Multistatic Integrated Sensing and Communications in 5G and Beyond for Moving Target Detection, Positioning, and Tracking"
+2507.04602,DragonFly: Single mmWave Radar 3D Localization of Highly Dynamic Tags in GPS-Denied Environments
+2507.07647,Consistent and Asymptotically Efficient Localization from Bearing-only Measurements
+2507.09215,Time-Varying Offset Estimation for Clock-Asynchronous Bistatic ISAC Systems
+2507.09268,Matched Filtering-Based Channel Estimation for AFDM Systems in Doubly Selective Channels
+2507.08193,Entity-Specific Cyber Risk Assessment using InsurTech Empowered Risk Factors
+2507.12211,Cell Sensing: Traffic detection
+2507.12042,Stereo Sound Event Localization and Detection with Onscreen/offscreen Classification
+2507.12166,RadioDiff-3D: A 3D$\times$3D Radio Map Dataset and Generative Diffusion Based Benchmark for 6G Environment-Aware Communication
+2507.14765,Multi Target Observability
+2507.17950,Deep Learning-based Position-domain Channel Extrapolation for Cell-Free Massive MIMO
+2507.17966,Time and Frequency Synchronization for Multiuser OTFS in Uplink
+2507.18096,Geometrical portrait of Multipath error propagation in GNSS Direct Position Estimation
+2507.19882,Causality-aligned Prompt Learning via Diffusion-based Counterfactual Generation
+2507.19996,DOA Estimation via Optimal Weighted Low-Rank Matrix Completion
+2507.20825,Chirp-Permuted AFDM: A New Degree of Freedom for Next-Generation Versatile Waveform Design
+2507.06020,A Differential Evolution Algorithm with Neighbor-hood Mutation for DOA Estimation
+2507.20993,Personalized Treatment Effect Estimation from Unstructured Data
+2507.21792,Hybrid Causal Identification and Causal Mechanism Clustering
+2507.22176,"Derivative Estimation from Coarse, Irregular, Noisy Samples: An MLE-Spline Approach"
+2505.05003,Experimental Study on Reference-Path-Aided System Calibration for mmWave Bistatic ISAC Systems
+2508.00268,Channel Estimation for Flexible Intelligent Metasurfaces: From Model-Based Approaches to Neural Operators
+2211.10085,Identifying Unique Spatial-Temporal Bayesian Network without Markov Equivalence
+2508.02348,mmWave Radar-Based Non-Line-of-Sight Pedestrian Localization at T-Junctions Utilizing Road Layout Extraction via Camera
+2508.02223,The ECME Algorithm Using Factor Analysis for DOA Estimation in Nonuniform Noise
+2508.02334,Adaptive Phase-Shifted Pilot Design for Uplink Multiple Access in ISAC Systems
+2508.07513,Direction of Arrival Estimation with Virtual Antenna Array Using FMCW Radar Simulated Data
+2411.19923,Scalable Out-of-distribution Robustness in the Presence of Unobserved Confounders
+2501.07426,MVICAD2: Multi-View Independent Component Analysis with Delays and Dilations
+2508.10372,Environment Reconstruction in Terahertz Monostatic Sensing: Joint Millimeter-level Geometry Mapping and Material Identification
+2508.10783,Affine Frequency Division Multiplexing with Subcarrier Power-Level Index Modulation for Integrated Sensing and Communications
+2508.10826,The Future is Fluid: Revolutionizing DOA Estimation with Sparse Fluid Antennas
+2508.11060,Counterfactual Survival Q Learning for Longitudinal Randomized Trials via Buckley James Boosting
+2508.12614,Towards SISO Bistatic Sensing for ISAC
+2405.14802,Fast-DDPM: Fast Denoising Diffusion Probabilistic Models for Medical Image-to-Image Generation
+2508.15325,Some Optimal and Near Optimal Doppler Resilient Complementary Sequence Sets
+2508.15671,Discrete Radar based on Modulo Arithmetic
+2508.15375,Performance Analysis of RIS-Aided High-Mobility Wireless Systems
+2403.05654,Dynamic clustering for heterophilic stochastic block models with time-varying node memberships
+2508.17179,Polarization-Aware DoA Detection Relying on a Single Rydberg Atomic Receiver
+2508.18397,Mining the Long Tail: A Comparative Study of Data-Centric Criticality Metrics for Robust Offline Reinforcement Learning in Autonomous Motion Planning
+2508.18506,DoGFlow: Self-Supervised LiDAR Scene Flow via Cross-Modal Doppler Guidance
+2508.19177,Stoch-IDENT: New Method and Mathematical Analysis for Identifying SPDEs from Data
+2508.20594,UTA-Sign: Unsupervised Thermal Video Augmentation via Event-Assisted Traffic Signage Sketching
+2508.20369,Flexible XL-MIMO via Array Configuration Codebook: Codebook Design and Array Configuration Training
+2501.14701,An Unsupervised Natural Language Processing Pipeline for Assessing Referral Appropriateness
+2509.04415,Interpretable Clustering with Adaptive Heterogeneous Causal Structure Learning in Mixed Observational Data
+2509.03983,Joint Frequency-Space Sparse Reconstruction for DOA Estimation under Coherent Sources and Amplitude-Phase Errors
+2509.02116,Affine-Doppler Division Multiplexing for High-Mobility Wireless Communications Systems
+2410.04996,Assumption-Lean Post-Integrated Inference with Surrogate Control Outcomes
+2509.04629,On Time Delay Interpolation for Improved Acoustic Reflector Localization
+2509.04692,Tangential Velocity Estimation Using Near-Field Automotive Radar Model
+2509.00478,Pilot Allocation and Receiver Design for Cell-Free Massive MIMO ISAC Systems
+2509.05926,Meta-training of diffractive meta-neural networks for super-resolution direction of arrival estimation
+2509.06751,RadHARSimulator V1: Model-Based FMCW Radar Human Activity Recognition Simulator
+2509.07438,Timing the Message: Language-Based Notifications for Time-Critical Assistive Settings
+2509.07128,Contrast-Free Ultrasound Microvascular Imaging via Radiality and Similarity Weighting
+2502.01147,"Multi-target Range, Doppler and Angle estimation in MIMO-FMCW Radar with Limited Measurements"
+2509.11500,Dynamic Length FSK Waveforms for Joint Communications and Radar
+2509.11962,Identifiable Autoregressive Variational Autoencoders for Nonlinear and Nonstationary Spatio-Temporal Blind Source Separation
+2509.11630,Optimization research for rescue hot standby EMU location and coverage area in a large-scale high-speed railway network
+2509.01999,Non-Asymptotic Performance Analysis of DOA Estimation Based on Real-Valued Root-MUSIC
+2509.16700,Kalman Filtering-Assisted Node Deployment for Distributed OTFS-ISAC: A Geometry-Aware Design for the Joint Sensing and Communication
+2509.17247,DeepASA: An Object-Oriented One-for-All Network for Auditory Scene Analysis
+2509.17511,Single-Snapshot Localization Using Sparse Extremely Large Aperture Arrays
+2509.20454,Bridging Privacy and Utility: Synthesizing anonymized EEG with constraining utility functions
+2509.21162,A Secure ISAC Waveform Design Framework via Random Frequency and PRI Agility
+2509.20963,4D Computational Ultrasound Imaging of Carotid Artery Flow
+2509.22196,Mechanistic Independence: A Principle for Identifiable Disentangled Representations
+2502.20115,Multi-View Causal Discovery without Non-Gaussianity: Identifiability and Algorithms
+2509.22869,Scalable Wi-Fi RSS-Based Indoor Localization via Automatic Vision-Assisted Calibration
+2110.10586,Pattern Division Random Access (PDRA) for M2M Communications with Massive MIMO Systems
+2505.15987,Towards Identifiability of Interventional Stochastic Differential Equations
+2510.01544,Step-Aware Policy Optimization for Reasoning in Diffusion Large Language Models
+2510.01337,On the Identifiability of Latent Action Policies
+2510.02029,Joint DOA and Attitude Sensing Based on Tri-Polarized Continuous Aperture Array
+2510.03019,Physics-Constrained Inc-GAN for Tunnel Propagation Modeling from Sparse Line Measurements
+2510.03055,Compressed Multiband Sensing in FR3 Using Alternating Direction Method of Multipliers
+2502.02690,Controllable Video Generation with Provable Disentanglement
+2410.12491,Insights from the Inverse: Reconstructing LLM Training Goals Through Inverse Reinforcement Learning
+2510.04758,Provable Affine Identifiability of Nonlinear CCA under Latent Distributional Priors
+2410.23975,Average Controlled and Average Natural Micro Direct Effects in Summary Causal Graphs
+2510.08880,Online IMU-odometer Calibration using GNSS Measurements for Autonomous Ground Vehicle Localization
+2503.12517,Limited-Resolution Hybrid Analog-Digital Precoding Design Using MIMO Detection Methods
+2510.10901,A Symmetric-Key Cryptosystem Based on the Burnside Ring of a Compact Lie Group
+2510.11374,CIRSense: Rethinking WiFi Sensing with Channel Impulse Response
+2510.10796,Spatially Filtered Sparse Bayesian Learning for Direction-of-Arrival Estimation with Leaky-Wave Antennas
+2510.10923,Spatial Signal Focusing and Noise Suppression for Direction-of-Arrival Estimation in Large-Aperture 2D Arrays under Demanding Conditions
+2510.11216,"Normalized Ambiguity Function Characteristics of OFDM, OTFS, AFDM, and CP-AFDM for ISAC"
+2510.14523,On the Identifiability of Tensor Ranks via Prior Predictive Matching
+2505.04141,NAMO-LLM: Efficient Navigation Among Movable Obstacles with Large Language Model Guidance
+2510.17040,Diverse Influence Component Analysis: A Geometric Approach to Nonlinear Mixture Identifiability
+2510.16200,Performance Comparison of Joint Delay-Doppler Estimation Algorithms
+2510.18310,Towards Identifiability of Hierarchical Temporal Causal Representation Learning
+2510.17818,Single-Snapshot Gridless 2D-DoA Estimation for UCAs: A Joint Optimization Approach
+2510.19401,"Ray-Tracing Based Narrow-Beam Channel Simulation, Characterization and Performance Evaluation for 5G-R Systems"
+2510.19639,Micro-Doppler Energy-Based Robust Multi-Target Vital Signs Monitoring Using 77-GHz FMCW Radar with Spatiotemporal Adaptive Processing
+2502.17473,Model-Based Learning for DOA Estimation with One-Bit Single-Snapshot Sparse Arrays
+2510.20734,MIMO-Zak-OTFS with Superimposed Spread Pilots
+2510.20537,Path-Based Conditions for the Identifiability of Non-additive Nonlinear Networks with Full Measurements
+2510.20146,Deep Learning Based Joint Space-Time-Frequency Domain Channel Prediction for Cell-Free Massive MIMO Systems
+2510.21333,CausalRec: A CausalBoost Attention Model for Sequential Recommendation
+2510.21490,Analysis and Synthesis of Switched Optimization Algorithms
+2510.27192,From OFDM to AFDM: Enabling Adaptive Integrated Sensing and Communication in High-Mobility Scenarios
+2511.00700,Privacy-Aware Time Series Synthesis via Public Knowledge Distillation
+2511.01333,Transformer-Based Sparse CSI Estimation for Non-Stationary Channels
+2511.02728,A Non-Uniform Quantization Framework for Time-Encoding Machines
+2511.04471,Affine Frequency Division Multiplexing: From Communication to Sensing
+2511.04200,Ambiguity Function Analysis of AFDM Under Pulse-Shaped Random ISAC Signaling
+2511.04835,Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning
+2509.26573,Statistical Inference for Extended Target Detection in mmWave Automotive Radar
+2511.07167,Beyond Gaussian Assumptions: A General Fractional HJB Control Framework for Lévy-Driven Heavy-Tailed Channels in 6G
+2502.13429,Uplink Coordinated Pilot Design for 1-bit Massive MIMO in Correlated Channel
+2511.11237,An Efficient Algorithm for Minimizing Ordered Norms in Fractional Load Balancing
+2511.11569,Private Frequency Estimation Via Residue Number Systems
+2511.12791,Optimal Look-back Horizon for Time Series Forecasting in Federated Learning
+2509.13581,Invisible Ears at Your Fingertips: Acoustic Eavesdropping via Mouse Sensors
+2511.07836,Hyperellipsoid Density Sampling: Exploitative Sequences to Accelerate High-Dimensional Optimization
+2501.18577,Prediction-Powered Inference with Imputed Covariates and Nonuniform Sampling
+2511.14019,RISE: Single Static Radar-based Indoor Scene Understanding
+2511.14654,Improving segmentation of retinal arteries and veins using cardiac signal in doppler holograms
+2505.08046,Mobile Jamming Mitigation in 5G Networks: A MUSIC-Based Adaptive Beamforming Approach
+2511.14529,A Two-Stage ISAC Framework for Low-Altitude Economy Based on 5G NR Signals
+2511.15198,Space-Time-Frequency Synthetic Integrated Sensing and Communication Networks
+2511.16341,Arbitrary-Resolution and Arbitrary-Scale Face Super-Resolution with Implicit Representation Networks
+2511.17878,OFDM-ISAC Beyond CP Limit: Performance Analysis and Mitigation Algorithms
+2511.17991,Orthogonal Chirp Delay-Doppler Division Multiplexing (CDDM) Modulation for High Mobility Communications
+2511.20914,Distributionally Robust Cascading Risk in Multi-Agent Rendezvous: Extended Analysis of Parameter-Induced Ambiguity
+2511.20927,Operationalizing Quantized Disentanglement
+2511.21133,2D Sparse Array Design via Reweighted L1 Second Order Cone Programming for 3D Ultrasound Imaging
+2511.23292,FACT-GS: Frequency-Aligned Complexity-Aware Texture Reparameterization for 2D Gaussian Splatting
+2511.22144,Bistatic Passive Tracking via CSI Power
+2511.22473,Learning to Count Targets from Dual-Window: A CNN Approach for OFDM ISAC
+2511.23187,Near-Field Channel Estimation and Joint Angle-Range Recovery in XL-MIMO Systems: A Gridless Super-Resolution Approach
+2512.00036,Refined Bayesian Optimization for Efficient Beam Alignment in Intelligent Indoor Wireless Environments
+2501.15764,RIFT: Entropy-Optimised Fractional Wavelet Constellations for Ideal Time-Frequency Estimation
+2512.00374,Vision Transformer for Classification of UAV and Helicopters Using Micro-Doppler Spectrograms in Surveillance Radar
+2512.02353,A Cyclic Shift Embedded Pilot based Channel Estimation for Multi-User MIMO-OTFS systems with fractional delay and Doppler
+2510.13583,On the identifiability of causal graphs with multiple environments
+2512.05028,Efficient Decoders for Sensing Subspace Code
+2512.06837,Neural Factorization-based Bearing Fault Diagnosis
+2512.11667,Toward Scalable VR-Cloud Gaming: An Attention-aware Adaptive Resource Allocation Framework for 6G Networks
+2309.17110,Adaptive MIMO Radar Architecture for Energy-Efficient Wireless Sensing in the D-Band
+2505.22090,High Volume Rate 3D Ultrasound Reconstruction with Diffusion Models
+2510.13442,Geometry-Based Drift Compensation for Distributed Channel Sounding Measurements in Dynamic Drone Scenarios
+2512.16470,Acoustic RIS for Massive Spatial Multiplexing: Unleashing Degrees of Freedom and Capacity in Underwater Communications
+2512.16603,Quantile-based causal inference for spatio-temporal processes: Assessing the impacts of wildfires on US air quality
+2505.15215,Clustering and Pruning in Causal Data Fusion
+2512.18647,BeamformNet: Deep Learning-Based Beamforming Method for DoA Estimation via Implicit Spatial Signal Focusing and Noise Suppression
+2512.18792,The Dead Salmons of AI Interpretability
+2512.18981,An Fluid Antenna Array-Enabled DOA Estimation Method: End-Fire Effect Suppression
+2411.15057,Activity-dependent resolution adjustment for radar-based human activity recognition
+2512.22024,Direction Finding with Sparse Arrays Based on Variable Window Size Spatial Smoothing
+2404.15160,Vector Signal Reconstruction Sparse and Parametric Approach of direction of arrival Using Single Vector Hydrophone
+2505.03471,Signal Prediction by Derivative Samples from the Past via Perfect Reconstruction
+2505.11850,Identifying convex obstacles from backscattering far field data
+2512.24619,Decentralized No-Regret Frequency-Time Scheduling for FMCW Radar Interference Avoidance
+2512.24334,OptiVote: Non-Coherent FSO Over-the-Air Majority Vote for Communication-Efficient Distributed Federated Learning in Space Data Centers
+2601.05032,On the Impact of Channel Aging and Doppler-Affected Clutter on OFDM ISAC Systems
+2601.07139,AdaField: Generalizable Surface Pressure Modeling with Physics-Informed Pre-training and Flow-Conditioned Adaptation
+2601.06081,First Multi-Constellation Observations of Navigation Satellite Signals in the Lunar Domain by Post-Processing L1/L5 IQ Snapshots
+2601.06467,Neuro-Wideband WiFi Sensing via Self-Conditioned CSI Extrapolation
+2601.08326,From Antenna Abundance to Antenna Intelligence in 6G Gigantic MIMO Systems
+2601.10137,Step-by-Step Causality: Transparent Causal Discovery with Multi-Agent Tree-Query and Adversarial Confidence Estimation
+2601.11284,"""Can You Tell Me?"": Designing Copilots to Support Human Judgement in Online Information Seeking"
+2601.15790,Adaptive Non-Uniform Sampling of Bandlimited Signals via Algorithm-Encoder Co-Design
+2406.00778,Bayesian Joint Additive Factor Models for Multiview Learning
+2601.17678,DIML: Differentiable Inverse Mechanism Learning from Behaviors of Multi-Agent Learning Trajectories
+2601.17685,Sinh regularized Lagrangian nonuniform sampling series
+2601.17721,Doppler-Domain Respiratory Amplification for Semi-Static Human Occupancy Detection Using Low-Resolution SIMO FMCW Radar
+2502.19741,Causal Effect Estimation under Networked Interference without Networked Unconfoundedness Assumption
+2601.19623,Robust Covariance-Based DoA Estimation under Weather-Induced Distortion
+2601.20827,Low-Complexity Pilot-Aided Doppler Ambiguity Estimation for OTFS Parametric Channel Estimation
+2601.22523,Superimposed-Pilot OTFS Under Fractional Doppler: Modular End-to-End Learning
+2602.00411,SpyDir: Spy Device Localization Through Accurate Direction Finding
+2602.00582,Bridging Time and Frequency: A Joint Modeling Framework for Irregular Multivariate Time Series Forecasting
+2602.02248,A Novel ISAC Waveform Based on Orthogonal Delay-Doppler Division Multiplexing with FMCW
+2602.05405,Enabling Large-Scale Channel Sounding for 6G: A Framework for Sparse Sampling and Multipath Component Extraction
+2602.06801,On the Identifiability of Steering Vectors in Large Language Models
+2602.06980,Potential Role of Agentic Artificial Intelligence in Toxicologic Pathology
+2602.07203,Exactly Computing do-Shapley Values
+2602.07350,Pulse Shaping Filter Design for Zak-OTFS
+2602.07515,Beyond $λ/2$: Can Arbitrary EMVS Arrays Achieve Unambiguous NLOS Localization?
+2602.08203,An Experimental Study on Fine-Grained Bistatic Sensing of UAV Trajectory via Cellular Downlink Signals
+2602.08415,Reconfigurable Low-Complexity Architecture for High Resolution Doppler Velocity Estimation in Integrated Sensing and Communication System
+2505.10150,CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar
+2602.09536,"UAV-Assisted 6G Communication Networks for Railways: Technologies, Applications, and Challenges"
+2602.09776,Optimally Deployed Multistatic OTFS-ISAC Design With Kalman-Based Tracking of Targets
+2602.09034,Recovering Whole-Brain Causal Connectivity under Indirect Observation with Applications to Human EEG and fMRI
+2602.10392,Tensor Methods: A Unified and Interpretable Approach for Material Design
+2602.10417,RadarEye: Robust Liquid Level Tracking Using mmWave Radar in Robotic Pouring
+2602.11554,HyperDet: 3D Object Detection with Hyper 4D Radar Point Clouds
+2602.11814,A Comparative Study of MAP and LMMSE Estimators for Blind Inverse Problems
+2601.15113,Physics-Informed Implicit Neural Representation for Wireless Imaging in RIS-Aided ISAC System
+2602.12805,A Wavefield Correlation Approach to Improve Sound Speed Estimation in Ultrasound Autofocusing
+2602.13801,Joint Orientation and Weight Optimization for Robust Watertight Surface Reconstruction via Dirichlet-Regularized Winding Fields
+2602.13472,Non-Uniform Quantum Fourier Transform
+2602.13546,DopplerGLRTNet for Radar Off-Grid Detection
+2602.14004,Rethinking RSSI for WiFi Sensing
+2602.14629,Synthetic Aperture Communication: Principles and Application to Massive IoT Satellite Uplink
+2602.18086,Non-Contiguous Wi-Fi Spectrum for ISAC: Impact on Multipath Delay Estimation
+2602.20361,Learning During Detection: Continual Learning for Neural OFDM Receivers via DMRS
+2602.20909,"Continuous-Time Analysis of AFDM: Fundamental Bounds, and Effects of Pulse-Shaping and Hardware Impairments"
+2602.22006,Parallel Continuous-Time Relative Localization with Augmented Clamped Non-Uniform B-Splines
+2512.08352,On Discrete Ambiguity Functions of Random Communication Waveforms
+2602.22867,SO3UFormer: Learning Intrinsic Spherical Features for Rotation-Robust Panoramic Segmentation
+2602.23785,Provable Subspace Identification of Nonlinear Multi-view CCA
+2602.24278,Who Guards the Guardians? The Challenges of Evaluating Identifiability of Learned Representations
+2602.23539,Multi-Band Sensing in FR3 with Background Dense Multipath Components
+2603.01026,RaUF: Learning the Spatial Uncertainty Field of Radar
+2603.01729,Multi-patient Inverse Estimation of Effective Membrane Diffusion Coefficients in Calcium-Citrate Hemodialysis
+2603.00995,Fully-analog array signal processor using 3D aperture engineering
+2602.04083,Structure-Informed Estimation for Pilot-Limited MIMO Channels via Tensor Decomposition
+2603.07992,SI-ChainFL: Shapley-Incentivized Secure Federated Learning for High-Speed Rail Data Sharing
+2603.08311,Sign Identifiability of Causal Effects in Stationary Stochastic Dynamical Systems
+2602.03464,Multipath Extended Target Tracking with Labeled Random Finite Sets
+2603.09791,Trade-Offs in FMCW Radar-Based Respiration and Heart Rate Variability
+2603.08761,On the Formal Limits of Alignment Verification
+2603.09282,Two-Stage Hybrid Transceiver Design Relying on Low-Resolution ADCs in Partially Connected MU Terahertz (THz) MIMO Systems
+2603.11059,Identifying the Group to Intervene on to Maximise Effect Under Cross-Group Interference
+2603.11790,Disentangled Representation Learning through Unsupervised Symmetry Group Discovery
+2603.11970,Statistical and structural identifiability in representation learning
+2509.13505,Identifying Network Structure of Nonlinear Dynamical Systems: Contraction and Kuramoto Oscillators
+2509.14065,Identifying Network Structure of Linear Dynamical Systems: Observability and Edge Misclassification
+2603.11280,Performance Bounds and Robust Filtering for LEO Inter-Satellite Synchronization under Cross-Epoch Doppler Coupling
+2603.12728,Dual-Chirp AFDM for Joint Delay-Doppler Estimation with Rydberg Atomic Quantum Receivers
+2603.13112,AirGuard: UAV and Bird Recognition Scheme for Integrated Sensing and Communications System
+2603.14358,A Unified Pulse-Shaped OFDM Framework for Chirp-Domain Waveforms: Continuous-Time Modeling and Practical I/O Analysis
+2603.14809,A Unified Calibration Framework for Coordinate and Kinematic Parameters in Dual-Arm Robots
+2603.14882,LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models
+2504.09844,MegaScale-Data: Scaling Dataloader for Multisource Large Foundation Model Training
+2603.13981,NLOS-Aided Joint OTA Synchronization and Off-Grid Imaging for Distributed MIMO Systems
+2603.14542,A Decoupling-based Approach for Signature Estimation of Wideband XL MIMO-FMCW Radars
+2603.16549,Bridging the Simulation-to-Reality Gap in Electron Microscope Calibration via VAE-EM Estimation
+2603.19153,Mobile Radio Networks and Weather Radars Dualism: Rainfall Measurement Revolution in Densely Populated Areas
+2603.19778,Uniform Maximum Projection Designs for Computer Experiments
+2603.19706,A Deep Learning Approach to Multipath Component Detection in Power Delay Profiles
+2603.20926,Deep Adaptive Rate Allocation in Volatile Heterogeneous Wireless Networks
+2603.21247,Accelerate Vector Diffusion Maps by Landmarks
+2603.22258,Semi-Blind Channel Estimation and Hybrid Receiver Beamforming in the Tera-Hertz Multi-User Massive MIMO Uplink
+2501.16933,Rethinking the Win Ratio: A Causal Framework for Hierarchical Outcome Analysis
+2603.22596,ParlayMarket: Automated Market Making for Parlay-style Joint Contracts
+2603.23267,Geometric Direction Finding on Dynamic Manifolds: Unambiguous DOA Estimation for Spatially Undersampled UWB Arrays
+2603.24425,Stability in unlimited sampling
+2603.26506,Identifying Connectivity Distributions from Neural Dynamics Using Flows
+2603.28736,Deterministic Modeling of Dynamic ISAC Channels in RF Digital Twin Environments
+2511.08504,Low Overhead and Scalable Time-Frequency Pilots Design for MIMO OTFS Channel Estimation
+2604.02031,Rare-Aware Autoencoding: Reconstructing Spatially Imbalanced Data
+2604.01721,Phase-Shifted Pilot Design for NOMA-Empowered Uplink ISAC Systems
+2603.17979,AdaRadar: Rate Adaptive Spectral Compression for Radar-based Perception
+2604.02482,SEDGE: Structural Extrapolated Data Generation
+2604.02603,Rascene: High-Fidelity 3D Scene Imaging with mmWave Communication Signals
+2604.02941,MMTalker: Multiresolution 3D Talking Head Synthesis with Multimodal Feature Fusion
+2604.02897,Ground Reflection-Aided TomoSAR Imaging with 5G NR Signals
+2604.06041,Covering-radius and Collinearity- Minimizing Pilots for Channel Estimation in TDD Systems
+2604.05460,LLM Evaluation as Tensor Completion: Low Rank Structure and Semiparametric Efficiency
+2604.05462,Hierarchical Contrastive Learning for Multimodal Data
+2604.07254,Non-identifiability of Explanations from Model Behavior in Deep Networks of Image Authenticity Judgments
+2604.06790,Zero-Overhead Unambiguous Velocity Estimation in Multiband ISAC Systems Under Random Traffic
+2604.08162,Bayesian Tendon Breakage Localization under Model Uncertainty Using Distributed Fiber Optic Sensors
+2407.19426,Causal Discovery in Linear Models with Unobserved Variables and Measurement Error
+2604.09135,Identifying Causal Effects Using a Single Proxy Variable
+2604.09309,Iterative Identification Closure: Amplifying Causal Identifiability in Linear SEMs
+2604.15121,SRMU: Relevance-Gated Updates for Streaming Hyperdimensional Memories
+2604.14413,"Comprehensive Review of Doppler Shift Localization Methods: Advances, Limitations, and Research Opportunities"
+2602.15174,Large elements and advanced beamformers for increased field of view in 2-D ultrasound matrix arrays
+2604.15387,Robust Transmission Design for RIS-Assisted High-Speed Train Communication Coverage Enhancement With Imperfect Cascaded Channels
+2604.15403,Five Constructions of Asymptotically Optimal Aperiodic Doppler Resilient Complementary Sequence Sets with New Parameters
+2604.15470,Perron-Frobenius Contractive Operator Matching for Data-Driven Reachable Fault Identification and Recovery
+2604.15502,Direct and Ambient Backscatter Communications with a Dual-Function Radar Transmitter
+2604.16014,Unified Error Analysis of Multi-site Radar via Equivalent Angular Resolution
+2604.16781,Zak-OTFS: A Predictable Physical Layer for Communications and Sensing
+2604.17286,Depth Adaptive Efficient Visual Autoregressive Modeling
+2604.17568,Diverse Dictionary Learning
+2308.01802,Multi-Carrier Modulation: An Evolution from Time-Frequency Domain to Delay-Doppler Domain
+2604.18852,Multi-Target Estimation via Tensor Decomposition for Beyond Diagonal RIS-Aided Bistatic Sensing
+2604.19723,Coherent Direct Multipath SLAM
+2604.19904,New Insights into Channel vs Subspace Codes for Large-Scale Beamspace MIMO Channel Sensing
+2604.19983,Algebraic Diversity: Principles of a Group-Theoretic Approach to Signal Processing
+2604.20516,Efficient Symbolic Computations for Identifying Causal Effects
+2604.20949,Early Detection of Latent Microstructure Regimes in Limit Order Books
+2604.22054,Virtualizing the Senses: Enabling High-Precision ISAC on Commercial Cellular Infrastructure
+2604.22088,Zero-inflated modeling with smoothing on counting tensors
+2604.23790,A General Representation-Based Approach to Multi-Source Domain Adaptation
+2604.27626,Sensing-Assisted Channel Estimation for Flexible-Antenna Systems: A Unified Framework
+2604.27352,Array Zooming Optimization for Near-Field Localization With Movable Antennas
+2502.12642,Latency Minimization for Hybrid-Frequency UHD Upload in Double-IRS-Aided HSR Networks
+2605.00020,AirFM-DDA: Air-Interface Foundation Model in the Delay-Doppler-Angle Domain for AI-Native 6G
+2605.00623,Recovering Hidden Reward in Diffusion-Based Policies
+2605.01162,Propagation Mechanism-Aware Near-Field Spatially Non-Stationary Channel Estimation and Environment Mapping
+2605.01538,Automatic Aberration Correction for Transcranial Functional and Super-Resolution Ultrasound Imaging in Rodents and Nonhuman Primates
+2605.03856,Nested array design of extended coprime sets for DOA estimation of non-circular signals
+2605.03888,Multipath Exploitation in Highly Reflective Environments for Enhanced Microwave Imaging via Inverse Source Reconstruction
+2605.04601,Two-Point Resolution in Spectral Super-Resolution
+2605.04716,Multiuser OTFS Channel Parameter Estimation Toward Grid-Independent Regime
+2504.01832,Quantum Meets SAR: A Novel Range-Doppler Algorithm for Next-Gen Earth Observation
+2605.06315,End-to-End Identifiable and Consistent Recurrent Switching Dynamical Systems
+2605.06987,Response Time Enhances Alignment with Heterogeneous Preferences
+2506.09816,Identifiability Challenges in Sparse Linear Ordinary Differential Equations
+2605.10163,Coarsening Linear Non-Gaussian Causal Models with Cycles
+2605.10081,Polarization-Aware Ray-Tracing Enhanced Back-Projection Algorithm for Microwave Imaging in Complex Multipath Environments
+2605.10192,LO-Free Receiver: Next-Gen Low-Power Joint Communication and Sensing
+2605.10213,Unsupervised Online Channel Estimation for High-Mobility OFDM via Implicit Neural Representation
+2605.14949,A CUBS-Compatible Ultrasound Morphology and Uncertainty-Aware Baseline for Carotid Intima-Media Segmentation and Preliminary Risk Prediction
+2605.14039,FMCW Lidar Beyond Nyquist by Instantaneous Frequency Fitting
+2605.16094,GeoGS-CE: Learning Delay--Beam Channel Priors with 3D Gaussians for High-Mobility Scenarios
+2605.18189,Fast 5G Signal Acquisition by Using Non-Uniform Sampling
+2604.26793,Super-resolution Multi-signal Direction-of-Arrival Estimation by Hankel-structured Sensing and Decomposition
+2605.19610,Posterior Contraction of Lévy Adaptive B-spline Regression in Besov Spaces
+2605.19455,Sparse Fluid Antenna Arrays: Continuous Position Design Beyond Classical DOF Limits
+2605.19759,DAFT-s-AFDM Enabled ISAC Systems: Ambiguity Function Analysis and Waveform Design
+2605.21181,On the Identifiability of Semi-Blind Estimation in Cell-Free Massive MIMO Networks
+2605.21220,ASIND: Alternating Sparse Identification for Predicting Network Dynamics Without Knowledge
+2605.21020,Microwave Linear Analog Computer (MiLAC)-Aided MIMO Radar Sensing: Transmit Beamforming Design and DoA Estimation
+2404.05307,4D Radar Semantic Segmentation of People in Field Conditions Using Temporal Multi-View Networks
+2605.21895,Rotatable Antenna-Enhanced Wireless Sensing with Uniform Sparse Array via Tensor Decomposition
+2605.22961,OctCGS: Octree-Contextual Gaussian Splatting with Explicit Multi-Order Propagation Modeling for Channel Knowledge Map Construction
+2605.23831,Ray-Tracing vs. 3GPP TDL: Power Delay Profile Analysis in Outdoor-to-Indoor and Indoor Channels
+2605.24710,Feature Learning in Wide Neural Networks under $μ$P: Identifiability and Sparse-Dictionary Decomposition of the Mean-Field Limit
+2605.25383,Learning manifold diffusion semigroups from graph transition matrices
+2502.08236,Hierarchical Coherent Imaging of Composite Anisotropic Moving Targets in ISAC
+2605.28901,Identifiability of Low Frequency Li-ion Battery Parameters in Time Domain
+2605.29088,A Deep Learning Iterative Framework for Sentinel-1 Stripmap Enhancement Based on Azimuth Doppler Decomposition
+2506.00706,"Björck Sequences: Extension to Arbitrary Lengths, Correlation Analysis, and Applications to Wireless Systems"
+2605.13430,Towards a holistic understanding of Selection Bias for Causal Effect Identification
+2605.31267,Super-Resolution Experimental Validation and Polarimetric Extension of the Effective Roughness Diffuse Scattering Models
+2605.27753,Decoupled Delay-Doppler and Angle Estimation in BD-RIS Sensing via Nested Tucker Decomposition
+2606.00115,Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions
+2606.00412,Verifying global identifiability of parametric linear ODE models is NP-hard
+2606.02231,Identifiable Markov Switching Models with Instantaneous Effects and Exponential Families
+2606.00360,Ambiguity Analysis and Design of Sparse Arrays via Generalized Vandermonde Rank Conditions
+2606.01902,LO-Free Joint Communication and Sensing via Inter-Antenna Cross-Correlation and Graph-Based Spatial Phase Inference
+2606.06110,Subarray based Wideband Beamforming and Variational Sparse CSI Estimation for Low-Resolution MU THz MIMO Systems
+2606.08093,A Multi-modal Agentic Co-pilot for Evidence Grounded Computational Pathology
+2606.09176,Performance Evaluation of Social Learning
+2408.17221,Geometry of Lightning Self-Attention: Identifiability and Dimension
+2604.12497,Allocating Human Oversight in AI-Enabled Analytics
+2606.13702,Uniform Asymptotics of the Pseudo Wigner-Ville Distribution for Nonlinear Chirps
+2606.14293,On the Feasibility of Passive Bistatic ISAC Based on Unmodified LoRa
+2606.15978,Scalar-Stepsize Nonuniform Monte Carlo Optimistic Policy Iteration: A Certified Counterexample
+2606.16657,Towards mm-Level Accurate UWB Radar: High-Accuracy Phase-Based Obstacle Detection through Multi-Channel Fusion
+2405.07636,Nonlinear Network Identifiability with Full Excitations
+2311.03501,Maximum A Posteriori Direction-of-Arrival Estimation via Mixed-Integer Semidefinite Programming
+2511.09140,LMMSE-Optimal Pilot Pattern Design Based on Covariance Matrix Approximation for OFDM Channel Estimation in Doubly Dispersive Channel
+2606.17258,Single frequency filtering based multi-speaker direction of arrival estimation from stereo recordings
+2606.17263,Direction of arrival estimation from distant microphone data using single frequency filtering
+2606.17325,Backscatter Assisted Indoor NLOS Positioning
+2606.17801,Joint Direction-of-Arrival and Range Estimation for Millimeter-Wave Uniform Linear Array Radar
+2606.19704,Beyond Static Leaderboards: Predictive Validity for the Evaluation of LLM Agents
+2509.03488,Efficient DoA Estimation for Linear and Rectangular Arrays with Hybrid Architectures Using Compact DFT Codebooks
+2606.20569,On the Identifiability of User Adaptation in Co-Adaptive Neural Interfaces
+2606.21385,Unsupervised Disentanglement Without Compromises : How Functional Orthogonality Enforces Identifiability
+2606.22195,Resolving Multi-Target Association in OFDM-based ISAC via Vision-aided Multi-Modal Learning
+2606.26520,Multipath Adaptive Gated Bottleneck Latent ODE with Raman Data Fusion for Cell Culture Process Forecasting
+2606.26420,"MIMO Zak-OTFS: Channel Estimation, Detection, and Throughput Analysis"
+2606.27157,Single-Base-Station Indoor Localization via Super-Resolved Relative Power Delay Profiles
+2606.26323,"False Positives, False Negatives, and the Detection-Only Problem: A Hierarchical Model for Species Occurrence with Observation Error"
+2606.28228,Disentangling Continuous-Time Latent Dynamics: Identifiability of Latent SDEs via Diffusion Shifts
+2606.27970,"A Beamforming Microwave Interferometric Radiometer for High-resolution Passive Imaging: Concept, Modeling, and Preliminary Demonstration"
+2606.29123,On the Identifiability of Aided Inertial Navigation Under Measurement Delays: A Geometric Approach
+2607.01799,Expander Sparse Autoencoders: Parameter-Efficient Dictionaries for Mechanistic Interpretability
+2209.04942,Learning Consumer Preferences from Bundle Sales Data
+2607.03348,Diffusion-Based Noise-Adaptive Null-Space Channel Estimation for OFDM Systems
+2607.03699,Lost in Time? Continuous Symmetry and Identifiability in Aided Inertial Navigation with Unknown Measurement Delays
+2607.04627,"Reliability and Identifiability in Persona-Trained Monte Carlo: Variance Decomposition, Stability Bounds, and the Identifiability of Heterogeneous News Reaction"
+2607.04735,Identifiability of Relational Queries in Multi-View Pretraining
+2607.05179,Relational Multi-Agent Reinforcement Learning for Dynamic Pricing in High-Speed Railway Markets
+2607.05281,Routing Anonymity and Identifiability of Noisy Quantum Hardware
+2607.04703,Multi-Target ISAR Imaging of UAV Swarms Using Fast Reweighted Atomic Norm Denoising
+2607.05082,An Ambiguity-Function-Assisted Newtonized Channel Estimation Method for Pulse-Shaped AFDM Under Fractional Delay and Doppler
+2605.12569,Active Sensing with Meta-Reinforcement Learning for Emitter Localization from RF Observations
+2607.03088,Inferring Cooperativity From Pooled Measurements
+2607.08238,Structure Learning on Clustered Data
+2607.08108,Low-Complexity Gridless Single-Snapshot DoA Estimation via Truncated Hankel Newton-MUSIC
+2607.08611,Adaptive Wavelet Division Multiplexing for Heterogeneous Mobility Users
+2607.09276,An Improved Deep Reinforcement Learning Control Strategy for Traction Dual Rectifiers in EMUs
+2607.10462,Computing critical velocities in waveguides via multiparameter eigenvalue problems
+2607.11576,Physics-Informed Neural Networks for the High-Resolution Reconstruction of Flow Measurement Indicators in Fluid Dynamics
+2607.10456,Integrating Background Knowledge for Scalable Causal Discovery
+2607.06372,Groebner.jl: Fast Gröbner Tracing in Julia
+2607.12491,DOA Estimation from One-Bit Magnitude-Only Measurements via Sign-Consistency Optimization
+2607.12518,Cellular Signal Constructed Convolutional Vision Transformer for High Accuracy Positioning
+2607.13254,Attitude Estimation Using Inertial and Barometric Measurements
+2607.13891,PiVoT: A Variational Solution for Real-time Large-scale Multi-object Detection and Tracking under Heavy Clutter
+2607.13535,Cross-Field Channel Parameter Estimation and Channel Characterization at THz Bands in Indoor Scenarios
+2607.14122,Generalized Neural Distributional Regression
+2604.13778,Noncoherent Maximum Likelihood Detection for LoRa Signals in Multipath Fading
+2607.16080,Physics-Based Deep Spatiotemporal Hyperlocal Radar Nowcasting with a Multi-Variable U-Net for High-Resolution Precipitation Forecasting
+2607.15575,DFT-p-FDMA Based Chirp Transmission in CP-OFDM for Unified ISAC Waveform Design
+2607.17133,"Dynamic Channel Knowledge Map: Fundamentals, Construction, and Applications"
+2607.17540,Program Synthesis for Simulation-Based Inference: Joint Model Selection and Parameter Estimation
+2607.16685,Semi-Supervised Conditional Diffusion via Label Augmentation
+2607.16611,RIS-Aided ISAC in Cluttered Environments
+2607.17589,Constrained Tensor Decomposition-Based Target Sensing for Sparse Non-Uniform Array-Enabled AFDM ISAC Systems
+2607.17663,Ambiguity Function Analysis of Pilot-Embedded Random OFDM Signals
+2607.20701,Near-Field Sampling for Line Sources
+2607.22430,On the Identifiability of Controlled World Models
+2607.22096,Noise-Robust Frequency Estimation via Overlapped Sampling-Intervals Zero-Crossing Fitting
+2607.22973,mmSimPrior: Learning Simulation Priors for Data-Efficient Real-World Generalizable Radar-Based Human Motion Reconstruction
+2607.23021,Electromagnetic Neural Network for Direction-of-Arrival Estimation
+2607.23249,Exploiting Movable Antennas for Multi-Target Wireless Sensing System in Multipath Environments
+2607.24463,Mind the Microphone Gap: Benchmarking Array Upsampling Strategies for Latent Acoustic Mapping
+2607.23182,Beyond ICA: Identifiability by Symmetry Breaking
+2607.24650,Density-Robust Spherical Coordinates from Persistent Cohomology
+2607.24330,Toward Alias-Free Channel Extrapolation in Upper Mid-Band Systems: A Spatial-Frequency-Temporal Tensor Learning Approach
+2607.23294,AIM: Amortized Inference for Multistate Transition Models
+2607.25810,Beam Selection for Delay-Doppler Visibility in Multi-Target MIMO-OFDM Sensing
+2607.24921,Simplex Demixing: Disentangling Multiple Light-Flavor Jets at Colliders
+2607.27450,Neural Network-Assisted CLEAN for Channel Modeling in Low-SNR Regimes
+2607.28035,Enhancing Irregular Time Series Forecasting with Continuous-Time Modeling Framework
+2607.28045,RaDiVe: Robust 4D Radar Odometry with Distance-Bounded NDT and Velocity-Discrepancy Point Uncertainty
+2607.27716,V-RIS: Virtual-Aperture DoA Estimation with Sparse RIS
+2607.27903,Multi-Chirp AFDM for Rydberg Atomic Quantum Receivers: Waveform and Algorithm Design
+2607.29363,Stable Autoregressive Speech Generation with Low-Frame-Rate High-Dimensional Continuous Tokens
+2608.01352,Spatiotemporal Proximal Causal Inference under Hidden Confounding and Interference
+2608.01383,On the Identifiability of Masked Prediction: Mode Blindness and Mask Schedules
+2608.02364,"Joint Retrieval of Radial Wind, Terminal Fall Velocity, and Median Diameter From Single-Polarization Fast-Scanning Weather Radar"
+2608.05636,Benefits of Shifting Passenger Traffic from Air to Rail: A Case Study of California High-Speed Rail
+2608.06799,Is Forward Prediction Enough? Physical State Grounding for JEPA World Models
+2608.07301,From Optimal Actions to World Models: Identifiability of Transition Kernels in Discounted MDPs
+2606.03121,TiWeaver: Unified Temporal Dynamics Modeling via Contextual Patching
+2608.07206,Sub-Sampling for Positioning Privacy in ISAC: Deception by Aliasing via Sparse Arrays and Pilots
+2608.08701,Anchor-Based AI Approach for Pre-Crash Object Detection Utilizing Micro-Doppler Signatures in Automotive Radar
+2608.11666,Sparse Rotatable Arrays (SRA): Unifying Array Aperture and Antenna Directivity for Wireless Communications
+2608.12046,Secure Coverage Enhancement in Aerial Reconfigurable Intelligent Surface-Assisted High-Speed Train Communication Systems
+2608.14097,Ambisonics Encoding of Room Impulse Responses using a Device-Agnostic Diffusion Mode
+2608.14168,An HFM-Inspired Random Access Preamble Design for NTN under High Doppler
+2608.14952,Evidence of Absence: Cross-Modal Abductive Risk Perception to Sustain World Models When Vision Fails
+2608.16420,Distortion-Aware Integrated Sensing and Communication with Affine Filter Bank Modulation
+2608.16705,Real-Time Symbol-Domain OFDM Radar in an OpenAirInterface 5G Base Station With O-RAN Sensing Services
+2608.20322,"A comparison between ceiling-mounted FMCW, IR-UWB and Wi-Fi radar for in-bedroom human activity monitoring and sleep interruption detection"
+2608.19785,Learning piecewise-smooth dynamical systems
+2608.20059,Velocity Index Modulation for Movable Antenna Systems
+2608.22891,Multipath Adaptive Video Streaming with Multiple Description Neural Video Codec over 5G Networks
+2608.21551,Sparse Separable Factor Analysis in the Complex Domain with an Application to Local Field Potential Data
+2608.23294,Dual-Orthogonality Waveforms for Integrated Communication and Imaging in Dynamic Multipath Channels
+2604.13584,UNRIO: Uncertainty-Aware Velocity Learning for Radar-Inertial Odometry
+2608.26932,Contact-Aided Factor-Graph Localization for Underwater Sampling
+2608.27113,Linear Independence of Polynomial Compositions and Identifiability of Deep Neural Networks
+2608.27354,Super-Resolution of Range-Doppler Maps: A Case Study with Chirp-Sequence Radar and Transformer
+2608.27838,Observability Analysis for Fusion of Doppler Measurements in Multistatic Radar Near the Tx-Rx Baseline
+2608.27614,Joint User Association and Pilot Assignment via Phase-Shifted Pilots for Scalable Cell-Free mMIMO
+2608.28799,Separable Nonnegative Matrix Factorization Using Powered Ratio-of-Norms Regularization
+2608.29194,RLG-TPV: Radar- and LiDAR-Guided Tri-Perspective View Fusion for Camera-Radar 3D Object Detection
+2608.29538,As-Rigid-As-Possible Deformation of Gaussian Radiance Fields
+2608.30623,Compressed Single-Tone Frequency Estimation With Unknown Complex Gain: Singular Rates and Global Identifiability
+2608.30794,Doppler Effect in High-Mobility Free Space Optical Links with Multicarrier Intensity Modulation
+2412.08472,Local Identifiability of Networks with Nonlinear Node Dynamics
+2609.04669,Ultra-High Resolution Method for Multipath Within a Co-Delay-Doppler Bin in DFT-P-OCDM
+2609.05390,Energy-Efficient Waveform Design for ISAC Systems: An Ambiguity-Domain QoS Perspective
+2609.07034,Frequency Estimation Based on SNR-adaptive Frequency Estimator Under Wide SNR Range
+2609.08827,Hybrid Continuous DoA Estimation with Shared-Radius Co-Prime Circular Arrays
+2609.06098,Causal DAG Identification for Count Data via Poisson Thinning Structural Equation Models
+2609.06375,Reconfiguring Sparse Apertures: Partial-Mobility Planar FAS for 2-D DOA Estimation
+2609.07484,Robust Multi-Source DoA Estimation under Weather-Induced Distortion: Structured Covariance Methods and Performance Bounds
+2609.07698,Non-Uniform Antenna Array Design with Large Inter-Element Spacing for Massive MIMO
+2609.09486,Efficient Fairness Auditing Across Guidance Scales in Text-to-Image Diffusion Models via Causal Abstraction
+2609.09393,Frame-Induced Doppler Self-Ambiguity in SiriusXM Satellite Signals for Passive Radar
+2609.10300,Shaping Delay-Doppler Ambiguity in Practical OFDM-ISAC
+2609.10419,Robust Continuous Human Activity Recognition Using Deep Learning and Distributed Radar Sensors
+2609.11098,Neumann-Neumann Waveform Relaxation Method for Hyperbolic PDE with Time Delay
+2609.11606,Identifiability of Nonnegative Tensor Decompositions via Positive Scattering
+2609.12140,Joint Random Access and Localization in Cell-Free User-Centric Networks with Frequency-Selective Fading Channels
+2609.13329,When Do Pilots Matter for OFDM Sensing? Pilot-Data Resource Design for ISAC
+2609.19401,Phase-Coherent Doppler-Only Sensing for D-MIMO ISAC
+2609.21926,Kinks vs. Smoothness: Identifiability of Real Analytic nICA for Laplace-like Sources
+2609.22299,When Does Test-Time Physical Diagnosis Pay? A Frozen Policy Buys Evidence It Never Reads
+2609.22756,Two-Stage Refinement Sparse Channel Estimation for Reconfigurable Intelligent Metasurface Antenna (RIMSA) Massive MIMO
+2609.23372,Vision-Wireless Fusion for Multi-User Localization: A Cross-Modal Transformer Approach
+2609.23456,Smartphone GNSS Booster: Centimeter-Level Pedestrian Positioning Using a Portable Signal Re-Radiator
+2609.22180,A Nonuniform-Sampling Theory for Static Multi-Threshold Sampling
+2609.22314,"Integrated Sensing and Communications: A Tutorial on Mathematical Foundations, Signal Processing and System Design for 6G"
+2609.22994,"Full-Frame OFDM-ISAC: Joint Constellation, Pilot, and Receive-Filter Design"
+2609.25909,FM-OFDM: A Constant-Envelope Sensing Waveform with Phase-Differencing Receiver Processing
+2502.19076,Circulant ADMM-Net for Fast High-resolution DoA Estimation
+2609.30176,Track-conditioned Residual Frequency Estimation For Low-resolution FMCW Radar
+2609.32111,Complementary Waveform Coordination for Doppler-Resilient MIMO Radar
+2609.33373,Identity-Assisted Association of Unordered DOA Estimates for Neural Speech Source Tracking
+2609.34409,MASCIT: A Mask-Aware State Space Classifier for Naturally Irregular Time Series
+2609.32822,Characterizing the Effects of Mixed Division Waveform Schemes in MIMO Radar
+2609.34737,"Movable Antenna-Enhanced MIMO-OFDM ISAC: Ambiguity Function Analysis, Waveform Design and Antenna Position Optimization"
+2609.34797,Cross-Room Passive WiFi Tracking: Joint Estimation of Target Trajectory and Virtual Transmitter Location
+2609.37944,Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems
+2610.01261,Doppler-Only Extended Target Tracking in a Distributed Antenna System
+2610.03101,Invariance of Clustering Operations in Causal Effect Identification
+2610.05758,A Three-Dimensional Reverse-Projection Method for Sparse Point Cloud Completion and Its Application to High-Speed Train Nose Reconstruction
+2610.04640,Hypergraph Representation Learning with Hyperlink Random Effects
+2610.05019,Joint Target-Tag Estimation in Ambient Backscatter-Based ISAC
+2610.06073,On the Sum of Inverse Gamma RVs and its Application to Wireless Communications Networks
+2610.07340,CausalBind: Causal Modeling and Learning for Protein-Molecule Virtual Screening
+2610.07871,LEO Signals-of-Opportunity for Navigation in Urban Environments: A GLRT-Assisted Off-Grid SBL Approach
+2610.07462,Comparative Analysis of Filter Bank Waveforms for ISAC Systems: 2D-FFT FB and AFBM
+2610.09421,Physics-Aware Power Optimization for Rydberg Quantum Arrays via Barankin Bound Minimization
+2610.09889,"Identifiability of a dissipative knowledge-dynamics model: exact recovery under designed excitation, degeneration on observational data"
+2610.09687,The Silhouette Operator: Identifiability of Low-Rank Measures from One-Dimensional Projections
+2610.09172,Beyond the Doppler Dilemma: Improved Fast Weather Radar Unambiguous Doppler Velocity Spectrum Reconstruction from Sparse Aperiodic Sweeps
+2406.16041,Gridless Parameter Estimation in Partly Calibrated Rectangular Arrays
+2603.29102,Semantic Sensing: Toward a Task-Oriented Paradigm
+2610.10994,From Echoes to Evidence: Cooperative Fusion for Integrated Sensing and Communication
+2610.10869,Characterizing the Narrowband Ambiguity Function of Frequency Modulated OFDM Waveforms
+2610.11172,2D Coprime Pilots for Delay-Doppler Sensing in OFDM-ISAC Systems
+2610.12162,Statistical Analysis of 3D Ambiguity Functions for Random MIMO-OFDM Signals
+2610.12733,Visual-Wi-Fi Navigation to Signal-Emitting Devices
+2610.13185,From Observation to Intervention: Identifiability of Latent User Bias in Human-AI Interaction
+2610.13304,DAG Structure Learning with Node-Varying Heavy-Tailed Disturbances
+2610.13433,CNN-Transformer with Sigmoid Label for High-Resolution Sub-Degree DOA Estimation
+2610.12686,Multistatic Terahertz ISAC for Object Shape Identification
+2610.12934,Self-Calibration DOA Estimation for Moving Dilated Arrays with Gain and Phase Errors
+2610.20928,Range Ambiguity Identification and Elimination by Leveraging Temporal Broadening Effect for THz Sensing
+2610.21888,Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols
+2610.22956,Continuous-Phase Frequency-Hopping MIMO Signaling and Processing for ISAC
+2610.23420,Pilot-Based Sensing With OFDM and AFDM: A Resource-Matched Performance Comparison
+2610.24732,"A Mathematical Framework for EEG Functional Connectivity: Taxonomy, Measure Relationships, Identifiability, and Analytical Bounds"
+2610.25979,Learnable Pilot Design for OFDM-based Deep Joint Source-Channel Coding
+2610.26630,Sensitivity and Identifiability of Tumor-Related Changes in Longitudinal Microwave Breast Imaging
+2610.19565,Identifiability-Guided Composite Load Modeling of AI Data Centers
+2610.27180,Meta-iLaD: Identifiable Latent Dynamics via Meta-Learning of Dynamics Environments
+2610.28134,Causal Discovery for Linear Models with Latent Confounding via Multi-domain Identifiable Representation Learning
+2610.29466,Approximate Matrix Multiplication through Joint Leverage Score Sampling
+2609.16931,Causal Discovery via Transformed Low-Rank Quantile Surfaces
+2610.29658,Training-Efficient Channel Estimation for the Multiuser Uplink Relying on Generalized Flexible Intelligent Metasurfaces
+2610.29365,Using Temporal Replication and Partial Pooling to Improve Practical Identifiability in Presence-Only Poisson Point Process Models
+2610.31310,Identifiability from Stationary Covariance in Linear SDEs with Reciprocal Interactions and Latent Variables
+2610.31815,A graph decomposition approach for the synthesis of EMPs in directed acyclic networks
+2610.32748,On the Identifiability of Hybrid Deep Generative Models: Meta-Learning as a Solution
+2610.34085,Doppler-aided Position-Velocity Tracking of Hidden Objects using mmWave Radar
+2610.39005,Self-Supervised Doppler-Guided RF Odometry
+2610.39041,Exponential-Nemytskii Neural Operators: Learning Field Evolution Across Step Sizes
+2610.39110,Sensing Fast and Distant Targets in Overspread Channels with Zak-OTFS and Modular Arithmetic
+2610.38484,A Parallel Two-Stage Prony Framework for Robust Delay-Doppler Estimation
+2610.38868,xCHEM: SDR-Based Multi-Link Channel Emulator for Real-Time Hardware-in-the-Loop Digital-Twin
+2610.40107,AFDM-ISAC Design Amalgamating FMCW Radar and Carrier Aggregation
+2003.03685,Discovering contemporaneous and lagged causal relations in autocorrelated nonlinear time series datasets
+2611.04927,Interpretability Analysis of End-to-End Learned CSI Feedback for Precoding-Oriented Massive MIMO
+2611.03664,Identifiability of Neologism Dynamics from Aggregate Corpus Counts
+2611.06180,Rohbau3D-Semantics: Dense Semantic and Instance Labels for Point Clouds of Indoor Shell Construction Scenes
+2611.07358,A Synchronized Tri-Modality Wireless System for Multi-Point Non-Contact Cardiac Monitoring
+2611.07732,Over-the-Scene Computation: Illumination-Programmed Functional Sensing of Unresolvable Populations
+2611.08870,Bidirectional Modeling of mmWave Human Signals for Enhancement & Synthesis
+2611.09728,SAGE-PAIR: Source-Pretrained Routed Residual Adaptation for Sparse-Feedback Recommendation
+2611.09451,Scalable BLE Channel Sounding Localization with Ranging-Assisted PDoA
+2611.08850,Stochastic High-Resolution Parameter-Based Channel Modeling for Sub-Terahertz Outdoor Device-to-Device Propagation at 145 GHz
+2611.09544,Sparse Array-Inspired Frame Structure Design for 5G NR ISAC
+2611.16177,Real-Time Low-Complexity Zak-OTFS with Superimposed Spread Pilots on GPUs
+2611.17673,Efficient Design of Flag Sequence Sets for Delay-Doppler Estimation via Riemannian Optimization
+2611.18509,An All-Digital Coherent AFSK Demodulator for CubeSat Applications
+2611.26083,"Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU"
+2611.26940,"CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation"
+2611.34453,DynaRC: Dynamics-Robust 4-D Radar Relocalization with Rate-Adaptive Sequence Matching
+2611.34786,Modeling time series of high-resolution spectra using the asymmetric Hilbert-Schmidt decomposition with application to radial velocity exoplanet searches
+2611.36054,"Aligned, yet distinct: Shared--Private Factorization of Multimodal Representations with Formal Guarantees"
+2611.34966,Identifiability of degradation severities from condition-monitoring records: exact residual ambiguity under partial intervention labels
+2611.36683,Unsupervised learning of physical concepts via causal representation learning
+2611.37082,Doppler-Resilient OFDM Transmission for Low-Altitude Wireless Networks Leveraging Affine-Frequency-Domain Pilot
+2611.37736,Marginal Independence and Sensitivity-Adjusted Residual-Covariance Testing under Additive Measurement Error
+2612.02153,MIMO-OTFS Channel Estimation as a Frequency Estimation Problem: A Pilot Design with 2D Cyclic Prefix
+2612.02679,Identifiability of LLaMA-style decoders
+2612.03614,Revisiting Beam Coherence Time for Mobile mmWave: Inter-Path Differential Doppler
+2612.03602,Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice
+2612.05883,Seeing through a coupling: solvability and identifiability of multiphysical inverse problems
+2612.06340,Task-Preserving Embodied Communication through Multirotor Actuation
