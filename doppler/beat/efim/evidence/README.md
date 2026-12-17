@@ -22,10 +22,10 @@
 - [Zhou 等，5G-R 窄波束射线追踪](https://arxiv.org/abs/2510.19401)。高架、路堑、车站的传播特性随场景和波束宽度变化。支持按场景分组，不能证明其中任何一个场景必为双径。
 - [Charbonnier 等，FRMCS 城市铁路射线追踪](https://arxiv.org/abs/2506.16236)。考虑沿线金属支柱等近轨散射体。仅为几何建模动机，实验中的静止点没有指认为具体实物。
 - [Sionna v1.2.1 的 TDL-D 参数](https://github.com/NVlabs/sionna/blob/v1.2.1/src/sionna/phy/channel/tr38901/models/TDL-D.json) 已核对。采用 TR 38.901 的功率时延表和自建 16 正弦散射近似，非标准完整实现。TDL-D 是通用 LOS 失配测试。
-- [srsRAN PUSCH DM-RS 符号掩码](https://github.com/srsran/srsRAN_Project/blob/main/lib/scheduler/support/pusch/pusch_dmrs_symbol_mask.cpp) 的已有源码副本，参照 TS 38.211 表 6.4.1.1.3-3。Type A 单符号、首个符号 2、附加位置 pos1、覆盖到时隙尾的配置可得到 2、11。该映射不保证铁路调度具有某个跨时隙分配，不能把候选时隙图案称为现网配置。
+- [srsRAN PUSCH DM-RS 符号掩码](https://github.com/srsran/srsRAN_Project/blob/main/lib/scheduler/support/pusch/pusch_dmrs_symbol_mask.cpp) 的公开源码，参照 TS 38.211 表 6.4.1.1.3-3。Type A 单符号、首个符号 2、附加位置 pos1、覆盖到时隙尾的配置可得到 2、11。该映射不保证铁路调度具有某个跨时隙分配，不能把候选时隙图案称为现网配置。
 
 ## 查新覆盖
 
-本轮对 [InsightArxiv 数据镜像](https://github.com/xmkxabc/InsightArxiv) 的 354 个非连续日期文件按编号去重，日期从 2025-03-21 到 2026-12-08。280338 条跨学科元数据经宽筛（含五个指定种子）保留 577 条。对相关题名再抽取摘要核对，未逐篇阅读全文。目录中保存日期、预筛规则和候选题名，不含论文全文。另查了此前缓存的铁路摘要。镜像日期不等于首发日期，题名和版本以原始页面为准。
+本轮对 [InsightArxiv 数据镜像](https://github.com/xmkxabc/InsightArxiv) 的 354 个非连续日期文件按编号去重，日期从 2025-03-21 到 2026-12-08。280338 条跨学科元数据经宽筛（预设五个种子编号，未出现在当次镜像中的种子另查缓存）保留 577 条。对相关题名再抽取摘要核对，未逐篇阅读全文。目录中保存日期、预筛规则和候选题名，不含论文全文。另查了此前缓存的铁路摘要。镜像日期不等于首发日期，题名和版本以原始页面为准。
 
 IEEE Xplore、arXiv 原站、Crossref 和 OpenAlex 本轮直接访问受限。以上预印本按镜像摘要引用，不推断其正式出版状态。优先复核检索式包括 “confluent Vandermonde sparse sampling identifiability”, “nonuniform sinusoid sampling Fisher information unknown phase”, “coprime pilot delay Doppler ambiguity”, “coalescing multipath differential Doppler CRB” 和 “noncoherent OFDM multipath delay rank”。仍需核实经典非均匀采样、阵列秩和非相干估计文献，尤其是论文正文及其引文链。

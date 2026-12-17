@@ -2,6 +2,34 @@
 
 高速铁路 OFDM 双径估计研究。此处仅发布合成信号实验、复验程序和研究记录，不含线路数据。
 
+## 高速铁路非连续上行导频条件下近时延双径可辨识性分析与参数估计
+
+[研究衔接与铁路验证 PDF](doppler/beat/efim/bridge_report.pdf) · [三个及以上活跃时隙的定理](doppler/beat/efim/paired_rank.md) · [查新与出处](doppler/beat/efim/evidence) · [配对结果](doppler/beat/efim/bridge_summary.csv)
+
+2.1 GHz，500 km/h，30 kHz 子载波间隔。每个时隙有一对导频，36 个梳状子载波，单支路。研究共同消除直达径运动后的相对时延和差分多普勒。实验在同一批 DM-RS 观测上比较固定零频差和估计频差两种模型。未运行随机接入前导或跨信道的端到端仿真。全文查新仍待完成。
+
+在 doppler/beat/efim 的副本中运行以下命令。默认每种配置 200 个随机窗口。200 个窗口跨布局复用随机输入，不能把多布局记录当作额外独立样本。
+
+```matlab
+paired_rank_test();
+track_passage();
+for k=1:3
+    bridge_trial(k,200);
+end
+rail_prior(200);
+```
+
+随后运行 `python bridge_summary.py`。列 zero 表示将差分多普勒固定为零，free 表示全范围联合搜索，prior 只对初始搜索施加直达径几何约束，细化仍然自由。gain_low_ns 和 gain_high_ns 是相对 zero 的 RMSE 改善量逐项 95% 配对自助置信区间，cap_count 是到达迭代上限的样本数。所有样本均计入统计。误差和 NMSE 采用相同导频上的干净信号作为参照，NMSE 没有外推含义。
+
+| case_id | 信道配置 |
+|---|---|
+| 1–3 | 280 ns 受控双径，弱反射零频差、弱反射与强反射 −100 Hz |
+| 4–7 | 反射点按几何反算后固定。依次为 280 ns / −100 Hz、280 ns / −1000 Hz、100 ns / −1000 Hz 以及最后一组降低至 5 dB。其余 15 dB |
+| 8–9 | 三径与四径压力测试，按指定的 280 ns 反射径计误差 |
+| 10 | TDL-D 的功率时延谱加合成散射，只计导频重构误差，无唯一指定的目标径 |
+
+三个布局均从第 0 个时隙开始。0246 和 0146 的首尾时刻相同，0123 连续分配的跨度更短。轨旁反射体的位置为检验物理可行性而选，不用于估计线路发生概率。测试实际运行于单线程 Octave 9.4。未用保密数据或原始投稿材料作为仿真输入。
+
 ## 900 MHz 上行非连续时隙实验
 
 [中文报告](doppler/beat/efim/slot_report.pdf) · [命题与证明](doppler/beat/efim/rank_proof.md) · [分组结果](doppler/beat/efim/slot_summary.csv) · [仿真代码](doppler/beat/efim)
