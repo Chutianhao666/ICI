@@ -1,10 +1,11 @@
 function bridge_trial(layout,n)
+% China 5G-R UL carrier: 1965-1975 MHz, centre 1970 MHz.
+% 10 MHz channel, 30 kHz SCS, 24 carrier PRBs; UE pilot allocation is 6 PRBs.
 % Match both models to identical pilots. No transfer of estimates from PRACH.
 if nargin<2,n=200;end
 slots=[0 2 4 6;0 1 4 6;0 1 2 3];s=slots(layout,:);
 c=bridge_model(s);h=general_model(c);hc=general_model(c,-20:5:20,c.tau,0);
-assert(abs(c.losHz-967.77)<.1);
-% name, excess ns, reflection dB, differential Hz, direct-path pilot SNR
+assert(abs(c.losHz-907.86)<.1);
 cases={'pair',280,-8.7,0,15;'pair',280,-8.7,-100,15;'pair',280,3,-100,15;
        'geo',280,-8.7,-100,15;'geo',280,-8.7,-1000,15;'geo',100,-8.7,-1000,15;
        'geo',100,-8.7,-1000,5;'station',280,-5.2,-100,15;'hilly',280,-8.7,-100,15;
