@@ -6,7 +6,7 @@
 
 [研究衔接与铁路验证 PDF](doppler/beat/efim/bridge_report.pdf) · [三个及以上活跃时隙的定理](doppler/beat/efim/paired_rank.md) · [查新与出处](doppler/beat/efim/evidence) · [配对结果](doppler/beat/efim/bridge_summary.csv)
 
-2.1 GHz，500 km/h，30 kHz 子载波间隔。每个时隙有一对导频，36 个梳状子载波，单支路。研究共同消除直达径运动后的相对时延和差分多普勒。实验在同一批 DM-RS 观测上比较固定零频差和估计频差两种模型。未运行随机接入前导或跨信道的端到端仿真。全文查新仍待完成。
+中国 5G-R 上行频谱场景：NR n1，1965–1975 MHz（中心频率 1970 MHz），10 MHz 信道带宽。采用 n1 支持的 30 kHz SCS，最大配置 24 RB；仿真用户分配 6 PRB，其中每个 DM-RS 符号有 36 个 comb-2 导频。主模型使用 512 点 FFT 和 15.36 MHz 采样率。列车速度 500 km/h，基站几何与第一篇铁路研究保持同类设置。研究共同消除直达径运动后的相对时延和差分多普勒。实验在同一批 DM-RS 观测上比较固定零频差和估计频差两种模型。当前为 6 PRB 导频观测模型，未填充数据 RE 或其余 PRB，不等同于满载 PUSCH，也未运行 PRACH 到 PUSCH 的端到端仿真。30 kHz 是本研究选用的 NR n1 合法 numerology，不声称是所有 5G-R 网络唯一的强制 SCS。全文查新仍待完成。
 
 在 doppler/beat/efim 的副本中运行以下命令。默认每种配置 200 个随机窗口。200 个窗口跨布局复用随机输入，不能把多布局记录当作额外独立样本。
 
