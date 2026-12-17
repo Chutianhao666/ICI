@@ -25,8 +25,10 @@ if strcmp(kind,'geo')
  assert(abs(extra(0)*1e9/C-gap)<1e-5)
  assert(abs(-fc*(extra(1e-5)-extra(-1e-5))/(2e-5*C)-nu)<.001)
 end
-% Midpoint symbols, exact carrier phase over the useful symbol. The direct
-% geometric motion is removed. Other subcarriers are silent.
+% Midpoint symbols, exact carrier phase over the useful symbol.
+% A 6-PRB UE allocation is embedded in the 24-PRB, 10-MHz carrier.
+% Other REs are silent: this is a pilot-only estimation experiment, not
+% a fully loaded multi-user PUSCH waveform.
 dt=((0:N-1)'-(N-1)/2)/(N*c.df); tt=t+dt;
 bins=1+mod((-36:2:34)',N);fu=-2i*pi*(-36:2:34)'*c.df*1e-9;
 X=exp(1i*pi/4+1i*pi/2*randi([0 3],c.K,c.M));
