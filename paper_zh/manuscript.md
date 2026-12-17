@@ -191,7 +191,7 @@ $$ \min_{\mathbf x}\|\mathbf y-\mathbf A(\mathbf x)\mathbf A^\dagger(\mathbf x)\
 |:---|:---:|:---:|
 | 载波频率与速度 | 1.970 GHz，500 km/h | 900 MHz，350 km/h |
 | 子载波间隔与时隙长度 | 30 kHz，0.5 ms | 15 kHz，1 ms |
-| 系统带宽与最大 RB 数 | 10 MHz，24 RB | 10 MHz，24 RB |\n| 用户分配与每符号导频数 | 6 PRB，36 | 6 PRB，36 |
+| 系统带宽与最大 RB 数 | 10 MHz，24 RB | 10 MHz，24 RB |\n| 用户分配与每符号导频数 | 6 PRB，36 | 12 PRB，72 |
 | 导频频率跨度 | 2.10 MHz | 2.13 MHz |
 | 时隙内导频间隔 | 0.321094 ms | 0.642708 ms |
 | 0246 首尾跨度 | 3.321094 ms | 6.642708 ms |
