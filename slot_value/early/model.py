@@ -56,7 +56,7 @@ CASES={
  'loss':(350,50,100,-3.14,'same',0,0,0,20,0),
  'ongrid':(350,50,100,-3.14,'same',0,0,0,0,1),
 }
-def simulate(name,n,seed):
+def simulate(name,n,seed,*,jump_hz=None):
     speed,e,d0,p,state,stress,te,snr,jitter,present=CASES[name]
     rng=np.random.default_rng(seed)
     def u():return rng.uniform(-1,1,n)
@@ -77,6 +77,15 @@ def simulate(name,n,seed):
     other=fd*u()-los
     shift=np.clip(v+100*u()+los,-fd,fd)-los
     vr={'new':other,'drift':shift}.get(state,v)
+    # Controlled jump: draw the lower Doppler in the intersection of the
+    # physical intervals. Keeping both rays feasible avoids clipping large jumps.
+    if jump_hz is not None:
+        if not (0 <= jump_hz <= 2*fd) or not present or stress or state != 'same':
+            raise ValueError("jump requires two active paths and a feasible separation")
+        lower=-fd-los+(uv+1)*(fd-jump_hz/2)
+        v=lower+np.where(other+los>=0,jump_hz,0)
+        vr=lower+np.where(other+los<0,jump_hz,0)
+        assert np.all(np.abs(v+los)<=fd+1e-9) and np.all(np.abs(vr+los)<=fd+1e-9)
     a,b,ar,br=[ph(u()) for _ in range(4)]
     b*=10**(p/20)*present
     br*=10**(p/20)*(state!='none')
@@ -87,5 +96,5 @@ def simulate(name,n,seed):
     y=noise(a[:,None,None]*ofdm(data,t0,f,np.arange(14))+
             b[:,None,None]*ofdm(data,t0+d,f+v,np.arange(14)),N0)
     receive=NS(y=y,r=r,rvar=rvar,allow=allow)
-    truth=NS(d=d,f=f,v=v,x=data,present=present)
+    truth=NS(d=d,f=f,v=v,vr=vr,x=data,present=present)
     return receive,truth
