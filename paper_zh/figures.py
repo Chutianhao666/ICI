@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 out=Path(__file__).resolve().parent
-src=out.parent/'doppler/beat/efim'
+src=out/'data'
 mpl.rcParams.update({'font.family':'Noto Sans CJK JP','font.size':10,
  'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#72808a',
  'axes.labelcolor':'#172f44','axes.titleweight':'bold','axes.titlepad':9,

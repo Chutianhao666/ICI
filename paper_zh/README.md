@@ -1,16 +1,18 @@
+> 早期中文稿，研究多时隙 DM-RS。当前主线见[仓库首页](../README.md)。现有图片可直接用本目录 data 下的表重绘。以下涉及旧 MATLAB 仿真的复现步骤应在[完整快照](https://github.com/Chutianhao666/ICI/tree/f642c34b212a7018b5c4730a7b65bd0c51b373de)中执行。
+
 # 高速铁路非连续上行导频条件下近时延双径可辨识性分析与参数估计
 
-[PDF 阅读版](HSR_two_path_zh.pdf) · [可编辑 Word](HSR_two_path_zh.docx) · [中文源稿](manuscript.md) · [仿真代码与记录](../doppler/beat/efim/)
+[PDF 阅读版](HSR_two_path_zh.pdf) · [可编辑 Word](HSR_two_path_zh.docx) · [中文源稿](manuscript.md) · [仿真代码与记录](https://github.com/Chutianhao666/ICI/tree/f642c34b212a7018b5c4730a7b65bd0c51b373de/doppler/beat/efim/)
 
 本文仅研究两条主导路径。第 3 节给出单侧极限和时隙判据，第 4 节推导投影分数，第 5 节区分固定零频差、自由频差、加入局部几何约束的初值三种情况。采用合成波形，没有使用保密线路数据。文中使用接入后 PUSCH DM-RS 的导频位置，没有仿真 PRACH 到 PUSCH 的端到端接收链路。
 
 ## 核对正文和原始记录
 
-下表中的源文件均位于 [doppler/beat/efim](../doppler/beat/efim/)。
+下表中的源文件均位于 [doppler/beat/efim](https://github.com/Chutianhao666/ICI/tree/f642c34b212a7018b5c4730a7b65bd0c51b373de/doppler/beat/efim/)。
 
 | 正文 | 对应文件和选择条件 |
 |---|---|
-| 定理 1 | [解析证明](../doppler/beat/efim/paired_rank.md)、paired_rank_test.m、phase_rank.m、paired_rank.csv |
+| 定理 1 | [解析证明](https://github.com/Chutianhao666/ICI/blob/f642c34b212a7018b5c4730a7b65bd0c51b373de/doppler/beat/efim/paired_rank.md)、paired_rank_test.m、phase_rank.m、paired_rank.csv |
 | 命题 2 | general_model.m、general_score.m、general_check.m、check.csv。归一化分母取 1 与显式投影能量的较大者 |
 | 图 1 | figures.py 按 efim_raw.m 的实雅可比投影重新计算，时间中心初相为 π，频差为 −1000 Hz |
 | 表 1 | bridge_model.m、rail_slots.m、beat_model.m |
@@ -46,6 +48,6 @@
 
 ## 投稿前需要复核
 
-- [查新记录](../doppler/beat/efim/evidence/README.md) 保存了检索范围与限制。部分近期预印本依据题录和摘要，需核对全文、版本以及与定理 1 的重合范围。文稿不宣称首创。
+- [查新记录](https://github.com/Chutianhao666/ICI/blob/f642c34b212a7018b5c4730a7b65bd0c51b373de/doppler/beat/efim/evidence/README.md) 保存了检索范围与限制。部分近期预印本依据题录和摘要，需核对全文、版本以及与定理 1 的重合范围。文稿不宣称首创。
 - 两径在整个观测窗内可见，模型中的独立未知相位描述了保守的接收条件。仿真包含导频间 ICI，未测试满载业务的邻道数据干扰。几何约束初始化假定直射方向和速度已知。
 - 文中结果支持条件性的时隙选择结论。若进一步主张估计器本身比已有方法更优，需另加同模型、同先验与同搜索预算下的对照。
